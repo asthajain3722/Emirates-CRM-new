@@ -1,0 +1,51 @@
+# -------------------------
+# CodeIgniter 3
+# -------------------------
+
+# System folder (optional: only if you don't modify it)
+system/
+# Or if system is versioned, ignore its cache/logs
+system/cache/
+system/logs/
+
+# User uploads / assets (optional)
+uploads/
+assets/uploads/
+
+# Application logs
+application/logs/
+
+# CI3 cache
+application/cache/
+
+# Environment-specific config files
+application/config/app-config.php
+
+# Composer dependencies (if used)
+vendor/
+
+# Node modules (if using frontend tooling)
+node_modules/
+
+# IDE / Editor specific
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# PHPStorm metadata
+/.phpstorm.meta.php
+
+# Temporary files
+*.swp
+*.bak
+*.tmp
+
+# Ignore secrets or keys if present
+.env
+
+EMAIL_SMTP_CONFIG.md

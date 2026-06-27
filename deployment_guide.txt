@@ -1,0 +1,11 @@
+index.php
+define('ENVIRONMENT', 'production');
+
+
+application/config/app-config.php
+define('APP_BASE_URL', 'https://staging.emirates-worldwidecrm.com/');
+
+application/config/migration.php
+$config['migration_enabled'] = false;
+
+
